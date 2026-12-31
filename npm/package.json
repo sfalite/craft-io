@@ -1,0 +1,8 @@
+{
+  "name": "game-packages",
+  "private": true,
+  "description": "npm packages this game uses: add and remove them with `npx moddio add` / `npx moddio remove`.",
+  "dependencies": {
+    "three": "^0.188.0"
+  }
+}
